@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Pizza Delicious</title>
+	<link rel="stylesheet" href="style.css">
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+		integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
+		crossorigin="anonymous" referrerpolicy="no-referrer" />
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+	<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+</head>
+
+<body>
+
+	<div class="menubar">
+		<div class="container">
+			<div class="navbar">
+				<div class="logo"><a href="1-PizzaDelicious.html" class="text-decoration-none">
+						<span class="fas fa-pizza-slice logo-img fs-4"></span>
+						<span class="logo-name fs-4 px-1">Pizza</span>
+						<div class="fs-5" style="color: #ff9900;">Delicious</div>
+					</a></div>
+				<ul class="list navbar nav">
+					<li class="nav-item px-4"><a href="1-PizzaDelicious.html"
+							class="text-decoration-none fw-bold menuitem">Home</a></li>
+					<li class="nav-item px-4"><a href="2-Menu.html"
+							class="text-decoration-none fw-bold menuitem">Menu</a></li>
+					<li class="nav-item px-4"><a href="3-Services.html"
+							class="text-decoration-none fw-bold menuitem">Services</a></li>
+					<li class="nav-item px-4"><a href="4-About.html"
+							class="text-decoration-none fw-bold menuitem">About</a></li>
+					<li class="nav-item px-4"><a href="5-Contact.html"
+							class="text-decoration-none fw-bold menuitem">Contact</a></li>
+				</ul>
+			</div>
+		</div>
+	</div>
+
+	<div class="banner bg-dark">
+		<div id="demo" class="carousel slide" data-bs-ride="carousel">
+
+			<!-- Indicators/dots -->
+			<div class="carousel-indicators">
+				<button type="button" data-bs-target="#demo" data-bs-slide-to="0" class="active"></button>
+				<button type="button" data-bs-target="#demo" data-bs-slide-to="1"></button>
+				<button type="button" data-bs-target="#demo" data-bs-slide-to="2"></button>
+			</div>
+
+			<div class="carousel-inner">
+				<div class="carousel-item active">
+					<div class="item1">
+						<div class="text1 text-center text-light fw-bold" data-aos="fade-up" data-aos-duration="1500">
+							<h1 class="itemhead p-3">Welcome</h1>
+							<h2 class="p-3">We cooked your designed favourite pizzas recipe</h2>
+							<p class="p-4">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+								tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
+								quis nostrud exercitation ullamco.</p>
+							<button class="btn btn-outline btn-lg btn1 me-2">Order Now</button>
+							<button class="btn btn-outline-light btn-lg btn2">View Menu</button>
+						</div>
+					</div>
+				</div>
+				<div class="carousel-item">
+					<div class="item2">
+						<div class="text1 text-center text-light fw-bold" data-aos="fade-up" data-aos-duration="1500">
+							<div class="row m-0">
+								<div class="col-lg-6">
+									<img src="https://themewagon.github.io/pizza/images/bg_1.png" class="img-fluid"
+										alt="">
+								</div>
+								<div class="col-lg-6">
+									<h1 class="itemhead p-3">Delicious</h1>
+									<h2 class="p-3">Customized French & Italian cuisine</h2>
+									<p class="p-4">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do
+										eiusmod
+										tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
+										quis nostrud exercitation ullamco.</p>
+									<button class="btn btn-outline btn-lg btn1 me-2">Order Now</button>
+									<button class="btn btn-outline-light btn-lg btn2">View Menu</button>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="carousel-item">
+					<div class="item3">
+						<div class="text1 text-center text-light fw-bold" data-aos="fade-up" data-aos-duration="1500">
+							<div class="row m-0">
+								<div class="col-lg-6">
+									<img src="https://themewagon.github.io/pizza/images/bg_2.png" class="img-fluid"
+										alt="">
+								</div>
+								<div class="col-lg-6">
+									<h1 class="itemhead p-3">Crunchy</h1>
+									<h2 class="p-3">Italian Pizzas</h2>
+									<p class="p-4">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do
+										eiusmod
+										tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
+										quis nostrud exercitation ullamco.</p>
+									<button class="btn btn-outline btn-lg btn1 me-2">Order Now</button>
+									<button class="btn btn-outline-light btn-lg btn2">View Menu</button>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<button class="carousel-control-prev" type="button" data-bs-target="#demo" data-bs-slide="prev">
+				<span class="carousel-control-prev-icon"></span>
+			</button>
+			<button class="carousel-control-next" type="button" data-bs-target="#demo" data-bs-slide="next">
+				<span class="carousel-control-next-icon"></span>
+			</button>
+		</div>
+	</div>
+
+	<div class="contact">
+		<div class="row m-0">
+			<div class="col-lg-8 p-4 " style="background: rgb(14, 12, 12);">
+				<div class="row m-0  m-auto" data-aos="fade-up" data-aos-duration="1500">
+					<div class="col-lg-4">
+						<div class="row m-0 d-flex justify-content-between align-items-center h-100">
+							<div class="col-lg-2">
+								<div class="fa fa-phone fs-3" style="color: #ff9900;"></div>
+							</div>
+							<div class="col-lg-9">
+								<span class="text-white fs-6">000 (123) 456 7890</span>
+								<p class="text-secondary">A small river named Duden flows in the street</p>
+							</div>
+						</div>
+					</div>
+					<div class="col-lg-4">
+						<div class="row m-0 d-flex justify-content-between align-items-center h-100">
+							<div class="col-lg-2">
+								<div class="fa fa-map-marker fs-3" style="color: #ff9900;"></div>
+							</div>
+							<div class="col-lg-9">
+								<span class="text-white fs-6">198, 21th Street 32 Sec</span>
+								<p class="text-secondary">Suite 721 CHD-RD LDH 140016</p>
+							</div>
+						</div>
+					</div>
+					<div class="col-lg-4">
+						<div class="row m-0 d-flex justify-content-between align-items-center h-100">
+							<div class="col-lg-2">
+								<div class="fa fa-clock-o fs-3" style="color: #ff9900;"></div>
+							</div>
+							<div class="col-lg-9">
+								<span class="text-white fs-6">Open Monday-Saturday</span>
+								<p class="text-secondary">8:00am - 9:00pm</p>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="col-lg-4 p-4 " style="background: #ff9900;">
+				<div class="row m-0 d-flex justify-content-around align-items-center h-100" data-aos="fade-up"
+					data-aos-duration="1500">
+					<div class="col-lg-2">
+						<a href="" class="siteicon"><span class="fa fa-twitter fs-1"></span></a>
+					</div>
+					<div class="col-lg-2">
+						<a href="" class="siteicon"><span class="fa fa-facebook fs-1"></span></a>
+					</div>
+					<div class="col-lg-2">
+						<a href="" class="siteicon"><span class="fa fa-instagram fs-1"></span></a>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<div class="bio" style="background: url(https://themewagon.github.io/pizza/images/bg_4.jpg);">
+		<div class="row m-0">
+			<div class="col-lg-6 p-5 bioimg"></div>
+			<div class="col-lg-6 p-5">
+				<div class="biocontext" data-aos="fade-up" data-aos-duration="1500">
+					<h1 class="text-light">Welcome to <span class="fas fa-pizza-slice logo-img"></span> <span
+							style="color: #ff9900;">Pizza</span> A Restaurant</h1>
+					<p class="text-light fs-5">On her way she met a copy. The copy warned the Little Blind Text, that
+						where it came from it would have been rewritten a thousand times and everything that was left
+						from its origin would be the word "and" and the Little Blind Text should turn around and return
+						to its own, safe country. But nothing the copy said could convince her and so it didn’t take
+						long until a few insidious Copy Writers ambushed her, made her drunk with Longe and Parole and
+						dragged her into their agency, where they abused her for their.</p>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<div class="services">
+		<div class="container" data-aos="fade-up" data-aos-duration="1500">
+			<div class="text-center w-50 mx-auto py-5">
+				<h2>Our Services</h2>
+				<div class="decor py-3">
+					<span class="bg-dark"></span>
+					<div class="diamond bg-dark"></div>
+					<div class="diamond bg-dark"></div>
+					<span class="bg-dark"></span>
+				</div>
+				<p class="text-muted">Far far away, behind the word mountains, far from the countries Vokalia and
+					Consonantia, there live the blind texts.</p>
+			</div>
+			<div class="row m-0">
+				<div class="col-lg-4 text-center py-5">
+					<div class="box mx-auto mb-3">
+						<span class="fas fa-basket-shopping fs-1 p-4 my-3 text-muted serviceicon"></span>
+					</div>
+					<h3 class="my-2">Healthy Foods</h3>
+					<p class="my-2 text-muted">Even the all-powerful Pointing has no control about the blind texts it is
+						an almost unorthographic.</p>
+				</div>
+				<div class="col-lg-4 text-center py-5">
+					<div class="box mx-auto mb-3">
+						<span class="fas fa-shipping-fast fs-1 p-4 my-3 text-muted serviceicon"></span>
+					</div>
+					<h3 class="my-2">Fastest Delivery</h3>
+					<p class="my-2 text-muted">Even the all-powerful Pointing has no control about the blind texts it is
+						an almost unorthographic.</p>
+				</div>
+				<div class="col-lg-4 text-center py-5">
+					<div class="box mx-auto mb-3">
+						<span class="fas fa-pizza-slice fs-1 p-4 my-3 text-muted serviceicon"></span>
+					</div>
+					<h3 class="my-2">Original Recipes</h3>
+					<p class="my-2 text-muted">Even the all-powerful Pointing has no control about the blind texts it is
+						an almost unorthographic.</p>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<div class="meals mybg">
+		<div class="container py-5" data-aos="fade-up" data-aos-duration="1500">
+			<div class="text-center w-50 mx-auto py-5">
+				<h2 class="text-light">Hot Pizza Meals</h2>
+				<div class="decor py-3">
+					<span></span>
+					<div class="diamond"></div>
+					<div class="diamond"></div>
+					<span></span>
+				</div>
+				<p class="text-light">Far far away, behind the word mountains, far from the countries Vokalia and
+					Consonantia, there live the blind texts.</p>
+			</div>
+		</div>
+		<div class="row m-0 d-flex justify-content-between" class="mybg" id="print" data-aos="fade-up"
+			data-aos-duration="1500">
+		</div>
+	</div>
+
+	<div class="menu mybg">
+		<div class="heading py-5" data-aos="fade-up" data-aos-duration="1500">
+			<h2>OUR MENU PRICING</h2>
+			<div class="decor pt-3">
+				<span></span>
+				<div class="diamond"></div>
+				<div class="diamond"></div>
+				<span></span>
+			</div>
+		</div>
+		<div class="menulist">
+			<div class="container">
+				<div class="row m-0 d-flex justify-content-between align-items-center" class="mybg" id="print2"
+					data-aos="fade-up" data-aos-duration="1500">
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<div class="happyfaces mybg py-5">
+		<h3 class="text-light text-center py-2">Happy Faces</h3>
+		<div class="decor py-3">
+			<span></span>
+			<div class="diamond"></div>
+			<div class="diamond"></div>
+			<span></span>
+		</div>
+		<p class="text-light text-center py-2">Our Goal is our customer's satisfaction</p>
+		<div class="row m-0 align-items-center my-auto">
+			<div class="col-lg-3">
+				<img src="https://plus.unsplash.com/premium_photo-1679434184720-f729541052eb?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8cGVvcGxlJTIwaW4lMjByZXN0YXVyYW50fGVufDB8fDB8fHww"
+					class="img-fluid imgppl">
+			</div>
+			<div class="col-lg-3">
+				<img src="https://images.unsplash.com/photo-1529022805552-1c88a713c1c5?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8cGVvcGxlJTIwaW4lMjByZXN0YXVyYW50fGVufDB8fDB8fHww"
+					class="img-fluid imgppl">
+			</div>
+			<div class="col-lg-3">
+				<img src="https://www.visitphilly.com/wp-content/uploads/2023/06/Zahav-Dining-Room-Wide-by-D.Knoll-for-vp-2200x1237px.jpg"
+					class="img-fluid imgppl">
+			</div>
+			<div class="col-lg-3">
+				<img src="https://wp-otstatic.opentable.com/uploads/sites/468/2023/02/2023-glossary-restaurant-roles.webp"
+					class="img-fluid imgppl">
+			</div>
+		</div>
+	</div>
+
+	<div class="mybg">
+		<div class="container" data-aos="fade-up" data-aos-duration="1500">
+			<div class="row m-0">
+				<div class="col-lg-3 text-center py-5">
+					<div class="box mx-auto mb-3">
+						<span class="fas fa-pizza-slice fs-1 p-4 my-3 serviceicon" style="color: #ff9900;"></span>
+					</div>
+					<h3 class="my-2" style="color: #ff9900;">100</h3>
+					<p class="my-2 text-light">Pizza Branches</p>
+				</div>
+				<div class="col-lg-3 text-center py-5">
+					<div class="box mx-auto mb-3">
+						<span class="fas fa-award fs-1 p-4 my-3 serviceicon" style="color: #ff9900;"></span>
+					</div>
+					<h3 class="my-2" style="color: #ff9900;">85</h3>
+					<p class="my-2 text-light">Number of Awards</p>
+				</div>
+				<div class="col-lg-3 text-center py-5">
+					<div class="box mx-auto mb-3">
+						<span class="fas fa-smile-wink fs-1 p-4 my-3 serviceicon" style="color: #ff9900;"></span>
+					</div>
+					<h3 class="my-2" style="color: #ff9900;">10,567</h3>
+					<p class="my-2 text-light">Happy Customer</p>
+				</div>
+				<div class="col-lg-3 text-center py-5">
+					<div class="box mx-auto mb-3">
+						<span class="fas fa-users fs-1 p-4 my-3 serviceicon" style="color: #ff9900;"></span>
+					</div>
+					<h3 class="my-2" style="color: #ff9900;">900</h3>
+					<p class="my-2 text-light">Staff</p>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<div class="contact_us p-5" style="background: url(https://themewagon.github.io/pizza/images/bg_4.jpg);">
+		<div class="row m-0 d-flex align-items-center">
+			<div class="col-lg-6">
+				<div class="map-box d-flex justify-content-center">
+					<iframe
+						src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d27388.14542480038!2d75.89664211083986!3d30.900137100000016!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x391a9d0a7dfa4cb7%3A0xaaf8a065d39dd3f7!2z8J2Qj_CdkKLwnZCz8J2Qs_CdkJog8J2Qi_CdkKjwnZCv8J2QnvCdkKs!5e0!3m2!1sen!2sin!4v1772260958992!5m2!1sen!2sin"
+						width="400" height="400"
+						style="border: 8px solid black; outline: 8px solid #ff9900; border-radius: 200px;"
+						allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+				</div>
+			</div>
+			<div class="col-lg-6 h-100">
+				<div class="form p-3">
+					<div class="mb-3 mt-3">
+						<label for="text" class="form-label text-light">First Name:</label>
+						<input type="text" class="form-control" id="Ftext" placeholder="Enter your First Name"
+							name="Ftext">
+					</div>
+					<div class="mb-3">
+						<label for="text" class="form-label text-light">Last Name:</label>
+						<input type="text" class="form-control" id="Ltext" placeholder="Enter your Last Name"
+							name="Ltext">
+					</div>
+					<div class="mb-3">
+						<label for="msg" class="form-label text-light">Message:</label>
+						<input type="text" class="form-control" id="msg" row="3" placeholder="Your Message to us"
+							name="pswd">
+					</div>
+					<button type="submit" class="btn btn1">Submit</button>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<div class="about_us" style="background: url(https://themewagon.github.io/pizza/images/bg_4.jpg);">
+		<div class="row m-0">
+			<div class="col-lg-3 py-5">
+				<h5 class="py-4">About Us</h5>
+				<p class="py-3">Far far away, behind the word mountains, far from the countries Vokalia and Consonantia,
+					there live the blind texts. You will never forget the pizza which we serve to you.</p>
+				<div class="row m-0 d-flex justify-content-around align-items-center py-4">
+					<div class="col-lg-2">
+						<a href="" class="siteicon"><span class="fa fa-twitter fs-2 text-light"></span></a>
+					</div>
+					<div class="col-lg-2">
+						<a href="" class="siteicon"><span class="fa fa-facebook fs-2 text-light"></span></a>
+					</div>
+					<div class="col-lg-2">
+						<a href="" class="siteicon"><span class="fa fa-instagram fs-2 text-light"></span></a>
+					</div>
+				</div>
+			</div>
+			<div class="col-lg-3 py-5 d-flex justify-content-center">
+				<div>
+					<h5 class="py-4">Services</h5>
+					<ul class="list">
+						<li class="py-2">Cooked</li>
+						<li class="py-2">Deliver</li>
+						<li class="py-2">Quality Foods</li>
+						<li class="py-2">Mixed</li>
+					</ul>
+				</div>
+
+			</div>
+			<div class="col-lg-3 py-5">
+				<h5 class="py-4">Have a Question ?</h5>
+				<div class="row m-0 d-flex justify-content-between align-items-center py-2">
+					<div class="col-lg-2">
+						<div class="fa fa-phone fs-3" style="color: #ff9900;"></div>
+					</div>
+					<div class="col-lg-9">
+						<p class="text-secondary"> +2 392 3929 210</p>
+					</div>
+				</div>
+				<div class="row m-0 d-flex justify-content-between align-items-center py-2">
+					<div class="col-lg-2">
+						<div class="fa fa-map-marker fs-3" style="color: #ff9900;"></div>
+					</div>
+					<div class="col-lg-9">
+						<p class="text-secondary">203 ABCD LDH. CHandigarh Road, 32 Sector, Ludhiana, Punjab, India</p>
+					</div>
+				</div>
+				<div class="row m-0 d-flex justify-content-between align-items-center py-2">
+					<div class="col-lg-2">
+						<div class="fas fa-mail-bulk fs-3" style="color: #ff9900;"></div>
+					</div>
+					<div class="col-lg-9">
+						<p class="text-secondary"> info@yourdomain.com</p>
+					</div>
+				</div>
+			</div>
+
+			<div class="col-lg-3 py-5 d-flex justify-content-center align-items-center">
+				<div class="logo">
+					<span class="fas fa-pizza-slice logo-img fs-1"></span>
+					<span class="logo-name fs-1 px-1">Pizza</span>
+					<div class="fs-2" style="color: #ff9900;">Delicious</div>
+				</div>
+			</div>
+		</div>
+		<div class="py-3">
+			<p class="text-center">Copyright ©2026 All rights reserved | Made by DEVANSH</p>
+		</div>
+
+	</div>
+
+
+	<script>
+
+		var ar = [
+			{ Image: "https://assets.surlatable.com/m/15a89c2d9c6c1345/72_dpi_webp-REC-283110_Pizza.jpg" },
+			{ Name: "Italian Pizza", Des: "Far far away, behind the word mountains, far from the countries Vokalia and Consonantia", Price: 2.90 },
+			{ Image: "https://www.allrecipes.com/thmb/QgrET7z-QQ4mnM1gSQZCOS8sM44=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/1014051-29eb1797884c42d8bc52869e511a9fd0.jpg" },
+			{ Name: "Greek Pizza", Des: "Far far away, behind the word mountains, far from the countries Vokalia and Consonantia", Price: 2.90 },
+			{ Image: "https://www.tasteofhome.com/wp-content/uploads/2025/01/Loaded-Mexican-Pizza_EXPS_TOHEEVCB23_39441_P2_MD_05_04_4b.jpg" },
+			{ Name: "Caucasian Pizza", Des: "Far far away, behind the word mountains, far from the countries Vokalia and Consonantia", Price: 2.90 },
+			{ Image: "https://img.freepik.com/free-photo/pizza-pizza-filled-with-tomatoes-salami-olives_140725-1200.jpg" },
+			{ Name: "American Pizza", Des: "Far far away, behind the word mountains, far from the countries Vokalia and Consonantia", Price: 2.90 },
+			{ Image: "https://skydecklounge.in/wp-content/uploads/2022/01/Butter-Chicken-Pizza.jpg" },
+			{ Name: "Tomatoe Pie", Des: "Far far away, behind the word mountains, far from the countries Vokalia and Consonantia", Price: 2.90 },
+			{ Image: "https://pastapizza.cl/wp-content/uploads/2020/09/PIZZA-PASTA-PIZZA.jpeg" },
+			{ Name: "Margherita", Des: "Far far away, behind the word mountains, far from the countries Vokalia and Consonantia", Price: 2.90 },
+		]
+
+		var str = ""
+		for (var i = 0; i < ar.length; i++) {
+			if (i % 2 == 0) {
+				str += `
+				<div class="col-lg-2 p-2">
+					<img src="${ar[i].Image}" class="img-fluid">
+				</div>`
+			} else {
+				str += `
+					<div class="col-lg-2 p-2 text-light">
+						<h3>${ar[i].Name}</h3>
+						<p>${ar[i].Des}</p>
+						<div class="d-flex align-items-center">
+							<span class="price fs-4">$ ${ar[i].Price}</span>
+							<button class="btn btn2 text-light btn-outline-light ms-3">Order Now</button>
+						</div>
+					</div>
+
+				`
+			}
+		}
+
+		document.getElementById('print').innerHTML = str;
+
+		var ar2 = [
+			{ Image: "https://assets.surlatable.com/m/15a89c2d9c6c1345/72_dpi_webp-REC-283110_Pizza.jpg" },
+			{ Name: "Italian Pizza", Des: "A small river named Duden flows by their place and supplies", Price: 2.90 },
+			{ Image: "https://www.tasteofhome.com/wp-content/uploads/2025/01/Loaded-Mexican-Pizza_EXPS_TOHEEVCB23_39441_P2_MD_05_04_4b.jpg" },
+			{ Name: "Greek Pizza", Des: "A small river named Duden flows by their place and supplies", Price: 2.90 },
+			{ Image: "https://cdn.create.vista.com/api/media/small/399747762/stock-photo-top-view-delicious-italian-pizza-vegetables-salami-black-background" },
+			{ Name: "Caucasian Pizza", Des: "A small river named Duden flows by their place and supplies", Price: 2.90 },
+			{ Image: "https://img.freepik.com/free-photo/pizza-pizza-filled-with-tomatoes-salami-olives_140725-1200.jpg" },
+			{ Name: "American Pizza", Des: "A small river named Duden flows by their place and supplies", Price: 2.90 },
+			{ Image: "https://skydecklounge.in/wp-content/uploads/2022/01/Butter-Chicken-Pizza.jpg" },
+			{ Name: "Tomatoe Pie", Des: "A small river named Duden flows by their place and supplies", Price: 2.90 },
+			{ Image: "https://plus.unsplash.com/premium_photo-1733306588881-0411931d4fed?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8ZG9taW5vcyUyMHBpenphfGVufDB8fDB8fHww" },
+			{ Name: "Margherita", Des: "A small river named Duden flows by their place and supplies", Price: 2.90 },
+		]
+
+		var str2 = "";
+		for (var j = 0; j < ar2.length; j++) {
+			if (j % 2 == 0) {
+				str2 += `
+				<div class="col-lg-2 p-2">
+					<img src="${ar2[j].Image}" class="img-fluid dishimg">
+				</div>`
+			} else {
+				str2 += `
+					<div class="col-lg-4 p-2 text-light">
+						<div class="d-flex justify-content-between align-items-center px-3">
+							<h4>${ar2[j].Name}</h4>
+							<span class="price fs-4">$ ${ar2[j].Price}</span>
+						</div>
+						<p class="px-3">${ar2[j].Des}</p>
+						<div class="d-flex align-items-center">
+							<button class="btn btn2 text-light btn-outline-light ms-3">Order Now</button>
+						</div>
+					</div>
+
+				`
+			}
+		}
+		document.getElementById('print2').innerHTML = str2;
+
+
+	</script>
+	<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+	<script>
+		AOS.init();
+	</script>
+
+</body>
+
+</html>

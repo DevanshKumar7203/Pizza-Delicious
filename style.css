@@ -1,0 +1,237 @@
+body,
+html {
+	padding: 0px;
+	margin: 0px;
+}
+
+*{
+	font-family: "Poppins", Arial, sans-serif;
+}
+
+.menubar {
+	background: url(https://themewagon.github.io/pizza/images/bg_4.jpg);
+}
+
+.logo-img {
+	/* font-size: 25px; */
+	color: #ff9900;
+}
+.mustcol{
+	color: #ff9900;
+}
+
+.logo-name {
+	color: white;
+}
+
+.menuitem {
+	color: lightgrey;
+	transition: 0.3s ease;
+}
+
+.menuitem:hover {
+	color: #ff9900 !important;
+	padding-bottom: 5px;
+	border-bottom: 2px solid #ff9900;
+}
+
+.item1 {
+	background: linear-gradient(to left, rgb(0, 0, 0, .7), rgb(0, 0, 0, .6)), url(https://themewagon.github.io/pizza/images/bg_3.jpg);
+	background-size: 100% auto;
+	background-repeat: no-repeat;
+	height: 100vh;
+	background-position: center;
+}
+
+.item2 {
+	background: linear-gradient(to left, rgb(0, 0, 0, .7), rgb(0, 0, 0, .6)), url(https://themewagon.github.io/pizza/images/bg_1.jpg);
+	background-size: 100% auto;
+	background-repeat: no-repeat;
+	height: 100vh;
+	background-position: center;
+}
+
+.item3 {
+	background: linear-gradient(to left, rgb(0, 0, 0, .7), rgb(0, 0, 0, .6)), url(https://themewagon.github.io/pizza/images/bg_1.jpg);
+	background-size: 100% auto;
+	background-repeat: no-repeat;
+	height: 100vh;
+	background-position: center;
+}
+
+.text1 {
+	width: 80%;
+	margin-inline: auto;
+	padding-top: 100px;
+}
+
+.btn1 {
+	background-color: #ff9900 !important;
+	color: rgb(14, 12, 12) !important;
+	/* border: 2px solid black !important; */
+	transition: 0.3s ease;
+}
+
+.btn2 {
+	transition: 0.3s ease;
+}
+
+.btn2:hover {
+	/* background: #ff9900; */
+	background-color: #ff9900 !important;
+	color: rgb(14, 12, 12) !important;
+	border: none !important;
+}
+
+.btn1:hover {
+	background-color: transparent !important;
+	border: 2px solid rgb(14, 12, 12) !important;
+	color: #ff9900 !important;
+
+}
+
+.itemhead {
+	color: #ff9900;
+}
+
+.siteicon {
+	color: rgb(14, 12, 12);
+	transition: 0.3s ease;
+}
+
+.siteicon:hover {
+	color: white !important;
+	padding-bottom: 10px;
+	border-bottom: 5px solid white;
+}
+
+/*		https://cinquecentopizzeria.com/wp-content/uploads/2021/11/italian-food-1.jpg*/
+.bioimg {
+	background: url(https://dlq00ggnjruqn.cloudfront.net/prometheus/getImage?id=499823&width=1220&height=890);
+	background-size: 100% 100%;
+	background-position: center;
+	background-repeat: no-repeat;
+}
+
+.services {
+	background: #FAC564;
+}
+
+.box {
+	height: 90px;
+	width: 90px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	transition: .2s;
+	border: 1px solid dimgrey;
+}
+
+.serviceicon {
+	transition: .2s;
+}
+
+.box:hover {
+	transform: rotate(45deg);
+	background: #ff9900;
+	border: 1px solid white;
+}
+
+.box:hover .serviceicon {
+	transform: rotate(-45deg);
+	color: white !important;
+}
+
+.mybg {
+	background: linear-gradient(to left, rgb(0, 0, 0, .7), rgb(0, 0, 0, .7)), url("https://images.unsplash.com/photo-1682778418768-16081e4470a1?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8cmVzdGF1cmFudCUyMGJhY2tncm91bmR8ZW58MHx8MHx8fDA%3D");
+	background-size: 100% auto;
+	background-attachment: fixed;
+}
+
+.price {
+	color: #ff9900;
+}
+
+.heading {
+	text-align: center;
+	color: white;
+	font-family: sans-serif;
+}
+
+.decor {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 10px;
+}
+
+.decor span {
+	display: block;
+	width: 100px;
+	height: 3px;
+	background-color: gold;
+}
+
+.diamond {
+	width: 8px;
+	height: 8px;
+	background-color: gold;
+	transform: rotate(45deg);
+}
+
+.dishimg {
+	border-radius: 80px;
+}
+
+.imgppl {
+	border: 4px solid white;
+	outline: 4px solid #ff9900;
+}
+
+.contact_us {
+	background-color: black;
+}
+
+.about_us {
+	background-color: #101315;
+	color: white;
+}
+.banner-menu {
+	background: linear-gradient(to left, rgb(0, 0, 0, .5), rgb(0, 0, 0, .4)), url(https://themewagon.github.io/pizza/images/bg_3.jpg);
+	background-size: 100% auto;
+	background-repeat: no-repeat;
+	height: 100vh;
+	background-position: center;
+}
+.chef1{
+	background: url(https://themewagon.github.io/pizza/images/person_1.jpg);
+	background-position: center;
+	background-size: 100% auto;
+	height: 150px;
+	width: 150px;
+	border-radius: 180px;
+}
+.chef2{
+	background: url(https://themewagon.github.io/pizza/images/person_2.jpg);
+	background-position: center;
+	background-size: 100% auto;
+	height: 150px;
+	width: 150px;
+	border-radius: 180px;
+}
+.chef3{
+	background: url(https://themewagon.github.io/pizza/images/person_3.jpg);
+	background-position: center;
+	background-size: 100% auto;
+	height: 150px;
+	width: 150px;
+	border-radius: 180px;
+}
+.chef4{
+	background: url(https://themewagon.github.io/pizza/images/person_4.jpg);
+	background-position: center;
+	background-size: 100% auto;
+	height: 150px;
+	width: 150px;
+	border-radius: 180px;
+}
